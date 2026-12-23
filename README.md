@@ -30,6 +30,6 @@
 
 <details><summary>Spoiler</summary>
 
-其实，上面的蓝色字其实是灰的，蓝色是因为抠图没扣干净但是看起来不错w<details><summary>Spoiler</summary></details>
+其实，上面的蓝色字其实是灰的，蓝色是因为抠图没扣干净但是看起来不错w
 
 </details>
