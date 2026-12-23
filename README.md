@@ -17,7 +17,7 @@
 # 内容
 
 一个出售各种载具零件的商店，就像这样\
-![](https://i.postimg.cc/NFZCTjp9/2026-5-20.png)
+![](https://raw.githubusercontent.com/a-65536/Mod-Rimworld-MeowxVVECollaboration/refs/heads/main/Workshop/pictures/Content.png)
 
 # 可能想问
 

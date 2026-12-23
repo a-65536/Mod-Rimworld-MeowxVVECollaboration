@@ -3,7 +3,7 @@ A simple collaboration between [url=https://steamcommunity.com/sharedfiles/filed
 
 [h1]Content?[/h1]
 Adds a new store selling materials from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3014906877]VVE[/url], 
-[img]https://i.postimg.cc/NFZCTjp9/2026-5-20.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-Rimworld-MeowxVVECollaboration/refs/heads/main/Workshop/pictures/Content.png[/img]
 
 [h1]Maybe you want to know[/h1]
 Mid-game add / remove: No problem!

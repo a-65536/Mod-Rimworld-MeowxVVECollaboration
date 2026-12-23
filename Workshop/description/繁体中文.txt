@@ -5,7 +5,7 @@
 
 [h1]內容[/h1]
 一個出售各種載具零件的商店，就像這樣
-[img]https://i.postimg.cc/NFZCTjp9/2026-5-20.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-Rimworld-MeowxVVECollaboration/refs/heads/main/Workshop/pictures/Content.png[/img]
 
 [h1]可能想問[/h1]
 存檔中途加入 or 刪除：可以
